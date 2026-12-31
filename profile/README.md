@@ -1,41 +1,32 @@
-# agent-themes · Agent 桌面主题与视觉体验
+# Agent Themes · 桌面主题与智能伙伴
 
-这里按客户端生态独立分区收录 **Antigravity** 与 **Codex / ChatGPT** 的桌面主题、插件引擎、智能伙伴、素材归档与独立启动器。
+[在线预览](https://agent-themes.github.io/) · [私有备份 Releases](https://github.com/agent-themes/themes/releases)（需仓库权限）
 
-> **🌐 在线预览入口：[`https://agent-themes.github.io/`](https://agent-themes.github.io/)**（先选专区，再按属性分类与专属特性筛选；切换专区时背景风格同步切换）
->
-> **🗄️ 防删库全量备份**：全部 12 款作品的固定提交源码快照、最新发行包与校验清单均已归档在私有仓库 [`agent-themes/themes` Releases](https://github.com/agent-themes/themes/releases)（仅组织成员登录后可访问）。
+黑曜棱镜在两个专区共用一份备份，适用于 Antigravity。网盘条目暂仅收录链接。
 
-## 仓库结构说明
+## [Antigravity](https://agent-themes.github.io/#antigravity)
 
-| 仓库 | 可见性 | 用途 |
-| --- | :---: | --- |
-| [`.github`](https://github.com/agent-themes/.github) | 公开 | 组织简介、目录树与分类作品导航 |
-| [`themes`](https://github.com/agent-themes/themes) | 私有 | **防删库全量归档库**：metadata、离线预览图与 12 个 `archive-*` 全量备份 Releases |
-| [`agent-themes.github.io`](https://github.com/agent-themes/agent-themes.github.io) | 公开 | **统一在线预览总站**（[立即打开](https://agent-themes.github.io/)）：两步分区筛选与专区联动动态背景 |
+| 分类 | 名称 | 平台 | 备份 |
+|---|---|---|---|
+| 桌面主题 | [Antigravity 哈基米主题 · Hakimi Theme](https://agent-themes.github.io/preview.html?id=hakimi-theme) | Win / macOS / Linux | [下载](https://github.com/agent-themes/themes/releases/tag/archive-hakimi-theme) |
+| 桌面主题 | [Antigravity 哈基米星轨开机动画增强版 · Star-Orbit Suite](https://agent-themes.github.io/preview.html?id=hakimi-star-orbit) | Windows 10/11 | [下载](https://github.com/agent-themes/themes/releases/tag/archive-hakimi-star-orbit) |
+| 桌面主题 | [Ad Astra // LONE TRAIL (孤星)](https://agent-themes.github.io/preview.html?id=ad-astra) | Win / macOS* / Linux | [下载](https://github.com/agent-themes/themes/releases/tag/archive-ad-astra) |
+| 桌面主题 | [星之内海·阿瓦隆 · Avalon Star Sea](https://agent-themes.github.io/preview.html?id=avalon-star-sea) | Win / macOS / Linux | [下载](https://github.com/agent-themes/themes/releases/tag/archive-avalon-star-sea) |
+| 桌面主题 | [Obsidian Prism · 黑曜棱镜](https://agent-themes.github.io/preview.html?id=obsidian-prism) | Win / macOS / Linux | [下载](https://github.com/agent-themes/themes/releases/tag/archive-obsidian-prism) |
+| 桌面主题 | [Gemini-chan Cosmic Playground](https://agent-themes.github.io/preview.html?id=gemini-chan-cosmic-playground) | Win / macOS / Linux | [下载](https://github.com/agent-themes/themes/releases/tag/archive-gemini-chan-cosmic-playground) |
+| 桌面主题 | [Antigravity UI](https://agent-themes.github.io/preview.html?id=antigravity-ui) | macOS · Node.js 18+ | [下载](https://github.com/agent-themes/themes/releases/tag/archive-antigravity-ui) |
+| 素材与壁纸归档 | [Snowthaw Art Archive · Antigravity 主题皮肤与动态壁纸归档](https://agent-themes.github.io/preview.html?id=snowthaw-art-archive) | 综合归档包 · 4 Releases | [下载](https://github.com/agent-themes/themes/releases/tag/archive-snowthaw-art-archive) |
 
-## 作品导航
+## [Codex & ChatGPT](https://agent-themes.github.io/#codex-chatgpt)
 
-### ✦ Antigravity 专区（8 款）
-
-| 分类 | 作品 | 作者 | 系统 | 预览 |
-| --- | --- | --- | --- | :---: |
-| 🎨 桌面主题 | [Antigravity 哈基米主题 · Hakimi Theme](https://github.com/hillarybeasley8876-dot/antigravity-hakimi-theme) | hillarybeasley8876-dot | Win / macOS / Linux | [在线预览](https://agent-themes.github.io/preview.html?id=hakimi-theme) |
-| 🎨 桌面主题 | [Antigravity 哈基米星轨开机动画增强版](https://github.com/koubiiii/antigravity-skin-pack-) | koubiiii | Windows 10/11 | [在线预览](https://agent-themes.github.io/preview.html?id=hakimi-star-orbit) |
-| 🎨 桌面主题 | [Ad Astra // LONE TRAIL (孤星)](https://github.com/Apollyonin/astra-theme-antigravity) | Apollyonin | Win / macOS* / Linux | [在线预览](https://agent-themes.github.io/preview.html?id=ad-astra) |
-| 🎨 桌面主题 | [星之内海·阿瓦隆 · Avalon Star Sea](https://github.com/Phantasm-7th/avalon-star-sea) | Phantasm-7th | Win / macOS / Linux | [在线预览](https://agent-themes.github.io/preview.html?id=avalon-star-sea) |
-| 🧩 插件与增强引擎 | [Obsidian Prism · 黑曜棱镜](https://github.com/RMvdesi/obsidian-prism) | RMvdesi | Win / macOS / Linux | [在线预览](https://agent-themes.github.io/preview.html?id=obsidian-prism) |
-| 🧩 插件与增强引擎 | [Gemini-chan Cosmic Playground](https://github.com/Kaffey83/gemini-chan-cosmic-playground) | Kaffey83 | Win / macOS / Linux | [在线预览](https://agent-themes.github.io/preview.html?id=gemini-chan-cosmic-playground) |
-| 🧩 插件与增强引擎 | [Antigravity UI](https://github.com/laxino23/Antigravity-UI) | laxino23 | macOS | [在线预览](https://agent-themes.github.io/preview.html?id=antigravity-ui) |
-| 📦 素材与壁纸归档 | [Snowthaw Art Archive · 主题皮肤与动态壁纸](https://github.com/Snowthaw1027/Snowthaw-Art-Archive) | Snowthaw1027 | 综合归档包 | [在线预览](https://agent-themes.github.io/preview.html?id=snowthaw-art-archive) |
-
-### ◈ Codex & ChatGPT 专区（4 款）
-
-| 分类 | 作品 | 作者 | 系统 | 预览 |
-| --- | --- | --- | --- | :---: |
-| 🐉 智能伙伴 | [晴空之室 · Sunroom](https://github.com/sunmy0619/codex-sunroom-theme) | sunmy0619 | Windows · Mac 测试版 | [在线预览](https://agent-themes.github.io/preview.html?id=sunroom) |
-| 🐉 智能伙伴 | [白龙 · WhiteDragon](https://github.com/xiaoyangshuya/WhiteDragon) | xiaoyangshuya | Windows x64 | [在线预览](https://agent-themes.github.io/preview.html?id=white-dragon) |
-| 💎 桌面主题 | [ChatGPT Pearl · Eclipse](https://github.com/Eclipse-Astra/ChatGPT-Pearl-Eclipse) | Eclipse-Astra | Windows 11 x64 | [在线预览](https://agent-themes.github.io/preview.html?id=pearl-eclipse) |
-| 🚀 独立启动器 | [CODE X — BAILI / NOX7](https://github.com/qianqian466846954-creator/NOX7-launcher) | qianqian466846954-creator | macOS 14+ · Apple Silicon | [在线预览](https://agent-themes.github.io/preview.html?id=nox7) |
-
-> 注：`koubiiii/antigravity-skin-pack-` 原仓库名末尾含连字符 `-`；`Snowthaw-Art-Archive` 为综合归档库，本组织聚焦其中的 Antigravity 主题皮肤分包。安装前请查阅原项目许可说明与安全提示。
+| 分类 | 名称 | 平台 | 备份 |
+|---|---|---|---|
+| 桌面主题 | [晴空之室 · Sunroom](https://agent-themes.github.io/preview.html?id=sunroom) | Windows · Mac 测试版 | [下载](https://github.com/agent-themes/themes/releases/tag/archive-sunroom) |
+| 桌面主题 | [白龙 · WhiteDragon](https://agent-themes.github.io/preview.html?id=white-dragon) | Windows x64 | [下载](https://github.com/agent-themes/themes/releases/tag/archive-white-dragon) |
+| 桌面主题 | [ChatGPT Pearl · Eclipse](https://agent-themes.github.io/preview.html?id=pearl-eclipse) | Windows 11 x64 | [下载](https://github.com/agent-themes/themes/releases/tag/archive-pearl-eclipse) |
+| 桌面主题 | [CODE X — BAILI / NOX7](https://agent-themes.github.io/preview.html?id=nox7) | macOS 14+ · Apple Silicon | [下载](https://github.com/agent-themes/themes/releases/tag/archive-nox7) |
+| 桌面主题 | [Obsidian Prism · 黑曜棱镜](https://agent-themes.github.io/preview.html?id=prism-codex) | 适用于 Antigravity | [下载](https://github.com/agent-themes/themes/releases/tag/archive-obsidian-prism) |
+| 智能伙伴 | [小蕾米 · Remielle](https://agent-themes.github.io/preview.html?id=remielle) | Codex 原生 v2 | [下载](https://github.com/agent-themes/themes/releases/tag/archive-remielle) |
+| 智能伙伴 | [Codex GPT 龙娘桌宠](https://agent-themes.github.io/preview.html?id=dragon-pet) | Windows x64 | [下载](https://github.com/agent-themes/themes/releases/tag/archive-dragon-pet) |
+| 智能伙伴 | [智能伙伴 · 百度网盘分享](https://agent-themes.github.io/preview.html?id=baidu-pet) | 平台待核实 | 待核实 |
+| 智能伙伴 | [GPT DragonGirl](https://agent-themes.github.io/preview.html?id=dragon-girl) | Windows · macOS · Linux | [下载](https://github.com/agent-themes/themes/releases/tag/archive-dragon-girl) |
